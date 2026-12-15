@@ -1,0 +1,35 @@
+{
+  "appVersion": "1.00",
+  "noteUrl": "https://note.com/dandy_llama2312/m/m96d0c37e01fc",
+  "dataVersion": "2026-12-15-test",
+  "dataFile": "data.json",
+  "dataCount": {
+    "inns": 66,
+    "points": 34,
+    "pointNames": 40,
+    "recoCards": 37,
+    "events": 45,
+    "shops": 102
+  },
+  "dataSha256": "979a1a6e463ccb5d5ddf9c032d16051b8ead1647309686322ec8ec2085fc1764",
+  "history": [
+    {
+      "date": "2026-12-15",
+      "kind": "data",
+      "version": "2026-12-15-test",
+      "note": "更新テスト用（確認後に正式版へ戻す）"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "app",
+      "version": "1.00",
+      "note": "初版公開（データのみ更新。プログラムの更新は再配布で案内します）"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "data",
+      "version": "2026-12-15",
+      "note": "初版データ（アプリ内蔵データと同一内容：宿66軒・ポイント34か所・大会イベント・サーフショップ）"
+    }
+  ]
+}
