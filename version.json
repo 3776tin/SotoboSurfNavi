@@ -1,7 +1,7 @@
 {
   "appVersion": "1.00",
   "noteUrl": "https://note.com/dandy_llama2312/m/m96d0c37e01fc",
-  "dataVersion": "2026-12-15",
+  "dataVersion": "2026-12-15-test",
   "dataFile": "data.json",
   "dataCount": {
     "inns": 66,
@@ -11,8 +11,14 @@
     "events": 45,
     "shops": 102
   },
-  "dataSha256": "478af7c9d240856ba0c5504f0102e48862ebd0361d9fa5f5bf0a60aec9fdcf34",
+  "dataSha256": "979a1a6e463ccb5d5ddf9c032d16051b8ead1647309686322ec8ec2085fc1764",
   "history": [
+    {
+      "date": "2026-12-15",
+      "kind": "data",
+      "version": "2026-12-15-test",
+      "note": "更新テスト用（確認後に正式版へ戻す）"
+    },
     {
       "date": "2026-12-15",
       "kind": "app",
